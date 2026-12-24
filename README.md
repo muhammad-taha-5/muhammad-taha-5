@@ -106,79 +106,188 @@ Status   : Open to Internships & Collaborations
 
 ## 🚀 Featured Projects
 
-### 🌟 SkillSwap AI — Mega Project (4th Semester)
+### 01. 🤝 Amaanat — Community Aid & Donation Platform
+> *"Every Act of Kindness, Verified & Delivered."*
+
+<p>
+  <a href="https://github.com/muhammad-taha-5/-Amaanat-" target="_blank">
+    <img src="https://img.shields.io/badge/🔗_View_Repository-Amaanat-2EA44F?style=for-the-badge&logo=github" />
+  </a>
+  <img src="https://img.shields.io/badge/Tech-React_%7C_Vite_%7C_JavaScript-0ea5e9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Security-OTP_%26_CNIC_Verified-6366f1?style=for-the-badge" />
+</p>
+
+| 🚀 Innovation | 🎨 Design | ⚙️ Architecture & Logic |
+|:---|:---|:---|
+| 6-Digit OTP & Photo Delivery Proof | 4 Role-Based Dashboards (Donor, Recipient, Volunteer, Admin) | Modular React & Context API State |
+| Urgent Blood SOS & Medical Aid | Privacy-Gated Contact & Address Reveal | Family CNIC & Zakat Eligibility Safeguards |
+| Dry Ration Kits & Essentials Drives | Responsive 4-Stage Delivery Tracker | NGO Dispute Resolution & Volunteer Ratings |
+
+---
+- 🌍 Modular community aid platform supporting crowdfunding, medical assistance, urgent blood SOS matching, and essentials drives
+- 🔐 Multi-role dashboards (Donor, Recipient, Volunteer, NGO Admin) with 6-digit OTP pickup-to-delivery verification
+
+---
+### 02. 🌟 SkillSwap AI — Peer-to-Peer Learning Platform
 > *"Everyone is a teacher. Everyone is a student."*
 
 <p>
-  <img src="https://img.shields.io/badge/Status-Active_Development-brightgreen?style=for-the-badge" />
+  <a href="https://github.com/muhammad-taha-5/SkillSwap-AI-Powered-Peer-to-Peer-Learning-Platform" target="_blank">
+    <img src="https://img.shields.io/badge/🔗_View_Repository-SkillSwap_AI-2EA44F?style=for-the-badge&logo=github" alt="View SkillSwap AI Repository" />
+  </a>
+  <img src="https://img.shields.io/badge/Status-in progress-0ea5e9?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Type-AI_Powered-6366f1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/UI-Glassmorphism-0ea5e9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/UI-Glassmorphism-8b5cf6?style=for-the-badge" />
 </p>
 
 | 🚀 Innovation | 🎨 Design | ⚙️ Backend |
 |:---|:---|:---|
-| AI-Powered Skill Matching | Premium Glassmorphism UI | Firebase Real-Time DB |
+| AI-Powered Skill Matching | Premium Glassmorphism UI | Relational (Real-Time) DB |
 | Barter-Based Education System | 15px Backdrop Blur Effects | Single Page App (SPA) Logic |
 | Peer-to-Peer Learning Platform | Responsive & Animated | User Profile Algorithms |
 
 ---
 
-### 💣 Disaster Relief Resource Allocation
+
+### 03. 🤖 Modular AI Agent Workspace
+> *"Automated intelligent workflows powered by FastAPI and webhooks."*
+
 <p>
-  <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B" />
-  <img src="https://img.shields.io/badge/Type-Resource_Management-red?style=flat-square" />
+  <a href="https://github.com/muhammad-taha-5/Ai-agent" target="_blank">
+    <img src="https://img.shields.io/badge/🔗_View_Repository-Ai--agent-2EA44F?style=for-the-badge&logo=github" alt="View AI Agent Repository" />
+  </a>
+  <img src="https://img.shields.io/badge/Tech-Python_%7C_FastAPI-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/License-MIT-0ea5e9?style=for-the-badge" />
 </p>
 
-- 🔧 Designed an optimized resource management system for emergency aid distribution
-- ⚡ High-performance backend using advanced C++ data structures (Trees, Priority Queues)
+| 🚀 Innovation | 🎨 Design | ⚙️ Backend & Automation |
+|:---|:---|:---|
+| Modular AI Agent Orchestration | Clean Vanilla Frontend Interface | FastAPI High-Speed Backend |
+| Real-Time Webhook Triggers | Lightweight & Responsive Layout | Automated Task & API Pipelines |
+| Open-Source Extensible Workspace | Streamlined User Prompt Flow | Secure Environment & Endpoint Logic |
+
+---
+### 04. 🔍 Mini Search Engine — AI Project
+> *"Collaborative full-text search engine featuring ranking algorithms, phrase matching, and smart snippets."*
+
+[![View Repository](https://img.shields.io/badge/View_Repository-Mini_Search_Engine-2EA44F?style=for-the-badge&logo=github)](https://github.com/Moeez911/Ai-Project)
+[![Collaborated with Moeez Asif](https://img.shields.io/badge/Collaborated_with-Moeez_Asif-f59e0b?style=for-the-badge&logo=github)](https://github.com/Moeez911)
+![Python](https://img.shields.io/badge/Tech-Python_%7C_Search_Ranking-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+| 🚀 Innovation | 🎨 Architecture & Workflow | ⚙️ Core Engine |
+|:---|:---|:---|
+| Relevance Ranking Algorithms | Collaborative Team Architecture (`member_a/b/c`) | Exact Phrase Matching Logic |
+| Smart Contextual Snippet Extraction | CLI Terminal Search Scripts & Guides | Automated `pytest` Testing Suite |
+| Multi-Contributor Git Workflow | Clean Modular Documentation | Fast Document Indexing & Querying |
 
 ---
 
-### 🎵 Vibe Coding
-<p>
-  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=flat-square&logo=python" />
-  <img src="https://img.shields.io/badge/Type-Interactive_IDE-purple?style=flat-square" />
-</p>
+### 05. 📝 Custom Desktop Text Editor
+> *"Built from scratch with custom file architecture and integrated data structure analytics."*
 
-- 🎨 Immersive coding environment with **music-reactive code highlighting**
-- 🎮 Gamified challenges and real-time collaborative sessions
-- 🌈 Dynamic theming and modern UI frameworks
+[![View Repository](https://img.shields.io/badge/View_Repository-TEXT--EIDTOR-2EA44F?style=for-the-badge&logo=github)](https://github.com/muhammad-taha-5/TEXT-EIDTOR)
+![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Data Structures](https://img.shields.io/badge/Core-Data_Structure_Analytics-6366f1?style=for-the-badge)
+
+| 🚀 Innovation | 🎨 Features & UI | ⚙️ Architecture & Logic |
+|:---|:---|:---|
+| Proprietary `.mtk` File Format Support | Rich Text & `.doc` Formatting | Integrated Data Structure Analytics |
+| Custom Desktop Editor Engine | Image Insertion & Layout Control | Optimized Text Buffer Management |
+| Real-Time Document Metrics | Clean & Responsive Desktop Workspace | Low-Level File I/O & Memory Handling |
+
+---
+### 06. 💣 Disaster Relief Resource Allocation System
+> *"Optimized emergency aid distribution and regional disaster prediction powered by C++ data structures."*
+
+[![View Repository](https://img.shields.io/badge/View_Repository-Disaster_Relief-2EA44F?style=for-the-badge&logo=github)](https://github.com/muhammad-taha-5/Disaster-Reliefing-System-ReliefProg-with-fronted)
+![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Frontend](https://img.shields.io/badge/Frontend-HTML_%7C_CSS-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+| 🚀 Innovation | 🎨 Interface & Experience | ⚙️ Core Engine & Logic |
+|:---|:---|:---|
+| Regional Disaster Risk Prediction | Interactive Web Frontend Prototype | Priority Queues & Tree Data Structures |
+| Automated Emergency Aid Dispatch | Clean Resource Allocation Dashboard | Real-Time Relief Inventory Tracking |
+| Dynamic Severity-Based Prioritization | Structured Multi-Region View | High-Performance C++ Console Engine |
+
+---
+### 07. 🚗 Vehicle Rental Management System
+> *"Automated fleet booking, real-time availability tracking, and object-oriented billing engine."*
+
+[![View Repository](https://img.shields.io/badge/View_Repository-Vehicle_Rental_System-2EA44F?style=for-the-badge&logo=github)](https://github.com/muhammad-taha-5/RENTAL-SYSTEM-OF-VEHICALS)
+![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![OOP](https://img.shields.io/badge/Architecture-Object--Oriented-6366f1?style=for-the-badge)
+
+| 🚀 Innovation | 🎨 Interface & Workflow | ⚙️ Core Engine & Logic |
+|:---|:---|:---|
+| Automated Rental Cost & Tax Billing | Clean Menu-Driven Console Interface | Modular OOP Class Hierarchies |
+| Live Fleet Availability & Return Tracking | Role-Based Customer & Admin Flows | Persistent File-Based Record Storage |
+| Multi-Category Vehicle Classification | Structured Booking & Receipt Summary | Input Validation & Error Handling |
+
+---
+### 08. ♟️ Strategy Board Games Suite (Chess & Tic-Tac-Toe)
+> *"Python-powered gaming and analytics suite combining interactive Chess and Tic-Tac-Toe engines with data science libraries."*
+
+[![View Repository](https://img.shields.io/badge/View_Repository-Chess_%26_Tic--Tac--Toe-2EA44F?style=for-the-badge&logo=github)](https://github.com/muhammad-taha-5/chess-game-project-)
+![Python](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Data Stack](https://img.shields.io/badge/Libraries-NumPy_%7C_Pandas_%7C_Matplotlib-0ea5e9?style=for-the-badge)
+
+| 🚀 Innovation | 🎨 Interface & Visualization | ⚙️ Core Engine & Data Logic |
+|:---|:---|:---|
+| Complete Chess & Tic-Tac-Toe Python Engines | Matplotlib Win-Rate & Move Analytics Charts | NumPy 2D Matrix Board State & Vector Checks |
+| Automated Legal Move & Checkmate Validation | Clean Grid Rendering & Turn-Based Prompts | Pandas Match History & Player Stats Logging |
+| Data-Driven Game Telemetry & Performance Logs | Visual Endgame & Strategy Distribution Plots | Modular Python Scripting & State Algorithms |
+
+---
+### 09. 🧩 Real-World Advanced OOP Programs
+> *"Production-grade object-oriented software architectures solving real-world system modeling challenges."*
+
+[![View Repository](https://img.shields.io/badge/View_Repository-Advanced_OOP-2EA44F?style=for-the-badge&logo=github)](https://github.com/muhammad-taha-5/-Real-World-Advanced-program-in-oops-)
+![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+
+- 🏗️ Modular multi-class software architectures demonstrating Runtime Polymorphism, Operator Overloading, and Templates
+- 🛡️ Built with clean interface-logic separation, exception handling, and memory-safe real-world scenario simulations
 
 ---
 
-### 🏫 University Management Portal
-<p>
-  <img src="https://img.shields.io/badge/Language-C%2B%2B-00599C?style=flat-square&logo=c%2B%2B" />
-  <img src="https://img.shields.io/badge/Concepts-OOP_%7C_File_Handling-6366f1?style=flat-square" />
-</p>
+### 10. 🏫 University Management Portal
+> *"Console-based academic administration system built with object-oriented design and persistent file storage."*
 
-- 🏗 Console-based admin system using **Inheritance, Polymorphism & File Handling**
-- 📁 Complete semester 1 & 2 project showcase with mega-project integration
+[![View Repository](https://img.shields.io/badge/View_Repository-University_Portal-2EA44F?style=for-the-badge&logo=github)](https://github.com/muhammad-taha-5/1st-and-2nd-semester-project-with-mega-project-)
+![C++](https://img.shields.io/badge/Language-C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 
----
-
-### ⚙️ Software Engineering Foundation
-<p>
-  <img src="https://img.shields.io/badge/SOftware architcture _%26_OOP-555555?style=flat-square" />
-  <img src="https://img.shields.io/badge/Tool-Git_Branching-F05032?style=flat-square&logo=git" />
-</p>
-
-- 📖 Centralized repository for clean code principles and x86 Assembly mastery
-- 🔀 Advanced Git workflows: branching, merging, CI/CD pipelines
+- 🎓 Streamlines student, faculty, and course record management using Inheritance, Polymorphism, and File Handling
+- 📁 Consolidates complete 1st and 2nd semester coursework modules alongside an integrated mega-project
 
 ---
 
-### 🛠️ Addditional Key Projects
+### 11. ⚙️ Software Engineering & x86 Assembly Foundation
+> *"Low-level architecture mastery paired with clean coding standards and structured Git version control."*
 
-* **🤝 Amaanat — Community Aid & Donation Platform**  
-  A modular React web platform for crowdfunding, urgent blood SOS matching, and OTP-verified volunteer delivery tracking.  
-  [![View Amaanat](https://img.shields.io/badge/Open_Repository-Amaanat-2EA44F?style=for-the-badge&logo=github)](https://github.com/muhammad-taha-5/-Amaanat-)
+[![View Repository](https://img.shields.io/badge/View_Repository-x86_Assembly_Mastery-2EA44F?style=for-the-badge&logo=github)](https://github.com/muhammad-taha-5/Assembly-Language-x86-Mastery-)
+![Assembly](https://img.shields.io/badge/Focus-x86_Assembly_%26_Git-555555?style=for-the-badge)
 
-* **🤖 Modular AI Agent Workspace**  
-  A secure AI agent workspace built with FastAPI, vanilla frontend, and automated webhook workflows.  
-  [![View AI Agent](https://img.shields.io/badge/Open_Repository-Ai--agent-8A2BE2?style=for-the-badge&logo=github)](https://github.com/muhammad-taha-5/Ai-agent)
+- 📖 Covers register-level programming, memory addressing, interrupts, and hardware-level execution in x86 Assembly
+- 🔀 Implements structured Git branching, merging workflows, and clean software engineering practices
 
+---
+### ⚡ Vibe Coding & Backend Prototyping
+![Python](https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/Backend-FastAPI_%7C_70%25_Hands--On-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![REST API](https://img.shields.io/badge/Integration-REST_APIs_%26_Webhooks-6366f1?style=for-the-badge)
 
+- 🚀 Rapid AI-assisted prototyping and iterative problem-solving in **Python** for backend services and automation scripts
+- 🔌 Hands-on experience building modular endpoints with **FastAPI** alongside foundational **REST API** and webhook integrations
+
+---
+
+### 🏗️ Software Engineering & Collaborative Workflow
+![Software Architecture](https://img.shields.io/badge/Concepts-OOP_%26_System_Design_Basics-555555?style=for-the-badge)
+![Git & GitHub](https://img.shields.io/badge/Workflow-Git_Branching_%26_Orgs-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+- 📐 Applying **Software Engineering** fundamentals including **OOP Architecture**, UML/system modeling, and clean modular code structure
+- 🤝 Active team collaboration across **GitHub Organizations** (`MTK-DevCore`) with hands-on **Git branching, merging**, and multi-contributor workflows
+
+---
 ## 🏅 Leadership & Societies
 
 <table>
@@ -194,17 +303,17 @@ Status   : Open to Internships & Collaborations
 - 📅 Coordinated budgets and organized technical events including **hackathons**
 - 🏆 Active participation in competitive programming and society initiatives
 
----
-
 ## 🎖 Certifications & Achievements
 
 | Achievement | Grade / Status |
 |:---|:---:|
-| 🏆 OOP Lab — Object-Oriented Programming | `A Grade` |
-| 🏆 x86 Assembly Language Lab | `A Grade` |
-| 🔧 Git & GitHub — Advanced Workflows | `Proven Expertise` |
-| 📊 Python Problem Solving | `Ongoing` |
-| 🗄️ SQL (MySQL) — DBMS | `Ongoing` |
+| 🏆 DSA and / Object-Oriented Programming | `A / B Grade` |
+| 🏆 x86 Assembly Language Lab | `B Grade` |
+| 🤖 AI Automation & Agent Workflows — Decode Labs and Flyrank| `Internship  |
+| 🏛️ Founder & Maintainer — `MTK-DevCore` (GitHub Org) | `Open Source` |
+| 🗄️ Database Management Systems (MySQL) & DSA | `Completed` |
+| 🐍 Python, FastAPI & AI Engineering (RAG / Workflows) | `Active Builder` |
+| 🔧 Git & GitHub — Collaborative Branching & Orgs | `Hands-On` |
 
 ---
 
