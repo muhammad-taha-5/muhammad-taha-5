@@ -159,7 +159,7 @@ Status   : Open to Internships & Collaborations
 
 ### ⚙️ Software Engineering Foundation
 <p>
-  <img src="https://img.shields.io/badge/Focus-x86_Assembly_%26_OOP-555555?style=flat-square" />
+  <img src="https://img.shields.io/badge/SOftware architcture _%26_OOP-555555?style=flat-square" />
   <img src="https://img.shields.io/badge/Tool-Git_Branching-F05032?style=flat-square&logo=git" />
 </p>
 
@@ -167,6 +167,17 @@ Status   : Open to Internships & Collaborations
 - 🔀 Advanced Git workflows: branching, merging, CI/CD pipelines
 
 ---
+
+### 🛠️ Addditional Key Projects
+
+* **🤝 Amaanat — Community Aid & Donation Platform**  
+  A modular React web platform for crowdfunding, urgent blood SOS matching, and OTP-verified volunteer delivery tracking.  
+  [![View Amaanat](https://img.shields.io/badge/Open_Repository-Amaanat-2EA44F?style=for-the-badge&logo=github)](https://github.com/muhammad-taha-5/-Amaanat-)
+
+* **🤖 Modular AI Agent Workspace**  
+  A secure AI agent workspace built with FastAPI, vanilla frontend, and automated webhook workflows.  
+  [![View AI Agent](https://img.shields.io/badge/Open_Repository-Ai--agent-8A2BE2?style=for-the-badge&logo=github)](https://github.com/muhammad-taha-5/Ai-agent)
+
 
 ## 🏅 Leadership & Societies
 
